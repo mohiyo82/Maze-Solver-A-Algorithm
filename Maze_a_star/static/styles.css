@@ -1,0 +1,103 @@
+:root{
+  --cell-size: 40px;
+  --gap: 4px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.container {
+  width: max-content;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+  margin: 0 0 15px 0;
+  font-size: 20px;
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.mode-btn, .action-btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #d0d7e6;
+  background: #fff;
+  cursor: pointer;
+}
+
+.mode-btn.active {
+  background: #2b8cff;
+  color: white;
+  border-color: #2b8cff;
+}
+
+.action-btn {
+  background: #2b8cff;
+  color: white;
+  border-color: #2b8cff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(10, var(--cell-size));
+  grid-auto-rows: var(--cell-size);
+  gap: var(--gap);
+  padding: 10px;
+  background: linear-gradient(180deg,#eef4ff,#ffffff);
+  border-radius: 8px;
+}
+
+.cell {
+  width: var(--cell-size);
+  height: var(--cell-size);
+  border-radius: 4px;
+  background: #fff;
+  border: 1px solid #e1e7ef;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  user-select: none;
+  cursor: pointer;
+}
+
+.cell.wall { background: #2d3748; }
+.cell.start { background: #22c55e; color: white; }
+.cell.end { background: #ef4444; color: white; }
+.cell.path { background: #f59e0b; color: white; }
+
+.legend {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.legend .cell { width: 16px; height: 16px; border-radius: 3px; border: none; display:inline-block; margin-right:4px; vertical-align:middle; }
+.legend-start { background:#22c55e; }
+.legend-end { background:#ef4444; }
+.legend-wall { background:#2d3748; }
+.legend-path { background:#f59e0b; }
+
+.msg {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #1f2937;
+}

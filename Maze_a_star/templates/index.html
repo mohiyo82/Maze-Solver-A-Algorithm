@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Maze Solver - A*</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Maze Solver (10 × 10) — A* Algorithm</h1>
+
+    <div class="controls">
+      <div>
+        <button id="mode-wall" class="mode-btn active">Place Walls</button>
+        <button id="mode-start" class="mode-btn">Set Start</button>
+        <button id="mode-end" class="mode-btn">Set End</button>
+        <button id="clear-btn">Clear Walls</button>
+      </div>
+      <div>
+        <button id="solve-btn" class="action-btn">Solve A*</button>
+        <button id="reset-btn" class="action-btn">Reset All</button>
+      </div>
+      <div class="legend">
+        <span class="cell legend-start"></span> Start
+        <span class="cell legend-end"></span> End
+        <span class="cell legend-wall"></span> Wall
+        <span class="cell legend-path"></span> Path
+      </div>
+    </div>
+
+    <div id="grid" class="grid"></div>
+
+    <div id="msg" class="msg"></div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
